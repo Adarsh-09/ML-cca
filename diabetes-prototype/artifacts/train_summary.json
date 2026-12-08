@@ -1,0 +1,43 @@
+{
+  "trained_at_utc": "2026-12-08T16:35:08.102779+00:00",
+  "n_rows": 768,
+  "n_train": 614,
+  "n_test": 154,
+  "class_balance": {
+    "0": 500,
+    "1": 268
+  },
+  "train_class_balance": {
+    "0": 400,
+    "1": 214
+  },
+  "test_class_balance": {
+    "0": 100,
+    "1": 54
+  },
+  "missing_counts": {
+    "Pregnancies": 0,
+    "Glucose": 5,
+    "BloodPressure": 35,
+    "SkinThickness": 227,
+    "Insulin": 374,
+    "BMI": 11,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 0
+  },
+  "zero_counts_raw": {
+    "Glucose": 5,
+    "BloodPressure": 35,
+    "SkinThickness": 227,
+    "Insulin": 374,
+    "BMI": 11,
+    "Pregnancies": 111
+  },
+  "versions": {
+    "python": "3.14.0",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  }
+}

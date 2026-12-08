@@ -1,0 +1,43 @@
+{
+  "Logistic Regression": {
+    "params": {
+      "C": 0.1
+    },
+    "cv_roc_auc": 0.8443867663344408,
+    "grid_size": 5
+  },
+  "KNN": {
+    "params": {
+      "n_neighbors": 21,
+      "p": 2,
+      "weights": "distance"
+    },
+    "cv_roc_auc": 0.8336620985603543,
+    "grid_size": 28
+  },
+  "Naive Bayes": {
+    "params": {
+      "var_smoothing": 1e-09
+    },
+    "cv_roc_auc": 0.8281284606866002,
+    "grid_size": 6
+  },
+  "Decision Tree": {
+    "params": {
+      "criterion": "entropy",
+      "max_depth": 6,
+      "min_samples_leaf": 20
+    },
+    "cv_roc_auc": 0.7908990863787375,
+    "grid_size": 56
+  },
+  "Random Forest": {
+    "params": {
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "n_estimators": 100
+    },
+    "cv_roc_auc": 0.8418064784053156,
+    "grid_size": 36
+  }
+}

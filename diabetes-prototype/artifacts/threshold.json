@@ -1,0 +1,7 @@
+{
+  "Logistic Regression": 0.32,
+  "KNN": 0.38,
+  "Naive Bayes": 0.2,
+  "Decision Tree": 0.32,
+  "Random Forest": 0.35
+}
