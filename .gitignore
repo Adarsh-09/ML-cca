@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Outputs of the root analysis scripts
+figs/
+results.json
+nested.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

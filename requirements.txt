@@ -1,0 +1,5 @@
+# Prototype dependencies
+-r diabetes-prototype/requirements.txt
+
+# Extra dependency for the root analysis script (diabetes_case_study.py)
+seaborn>=0.13

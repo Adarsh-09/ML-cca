@@ -11,7 +11,9 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier
 warnings.filterwarnings("ignore")
 cols=["Pregnancies","Glucose","BloodPressure","SkinThickness","Insulin","BMI","DiabetesPedigreeFunction","Age","Outcome"]
-df=pd.read_csv("pima-indians-diabetes.csv",header=None,names=cols); zc=["Glucose","BloodPressure","SkinThickness","Insulin","BMI"]
+from pathlib import Path
+DATA_PATH=Path(__file__).resolve().parent/"diabetes-prototype"/"data"/"pima-indians-diabetes.csv"
+df=pd.read_csv(DATA_PATH,header=None,names=cols); zc=["Glucose","BloodPressure","SkinThickness","Insulin","BMI"]
 X=df.drop(columns="Outcome"); y=df.Outcome; Xn=X.copy(); Xn[zc]=Xn[zc].replace(0,np.nan)
 def pipe(est,scale=True,imp=True):
     s=[]

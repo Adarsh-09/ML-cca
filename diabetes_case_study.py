@@ -19,7 +19,9 @@ plt.rcParams.update({"font.family":"serif","font.size":10,"figure.dpi":150})
 import os; os.makedirs("figs",exist_ok=True)
 R = {}
 cols = ["Pregnancies","Glucose","BloodPressure","SkinThickness","Insulin","BMI","DiabetesPedigreeFunction","Age","Outcome"]
-df = pd.read_csv("pima-indians-diabetes.csv", header=None, names=cols)
+from pathlib import Path
+DATA_PATH = Path(__file__).resolve().parent / "diabetes-prototype" / "data" / "pima-indians-diabetes.csv"
+df = pd.read_csv(DATA_PATH, header=None, names=cols)
 feats = cols[:-1]
 R["shape"]=df.shape; R["dups"]=int(df.duplicated().sum()); R["nulls"]=int(df.isnull().sum().sum())
 R["class_counts"]=df.Outcome.value_counts().to_dict()
